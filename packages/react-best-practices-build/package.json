@@ -6,12 +6,14 @@
   "scripts": {
     "build": "pnpm build-agents && pnpm extract-tests",
     "build-agents": "tsx src/build.ts",
-    "build-all": "tsx src/build.ts --all",
+    "build-all": "tsx src/build.ts --all && tsx src/extract-tests.ts --all",
     "build-react": "tsx src/build.ts --skill=react-best-practices",
     "build-rn": "tsx src/build.ts --skill=react-native-skills",
     "build-composition": "tsx src/build.ts --skill=composition-patterns",
     "validate": "tsx src/validate.ts",
+    "validate-all": "tsx src/validate.ts --all",
     "extract-tests": "tsx src/extract-tests.ts",
+    "extract-tests-all": "tsx src/extract-tests.ts --all",
     "migrate": "tsx src/migrate.ts",
     "dev": "pnpm build && pnpm validate"
   },
